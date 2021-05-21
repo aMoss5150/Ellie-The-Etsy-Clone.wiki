@@ -1,4 +1,3 @@
-# MVP List
 
 Ellie is a site for users to get an idea of what it would cost for their dream Mustang Gt S550 build, compare products and get insights from product owners
 
