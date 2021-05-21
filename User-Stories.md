@@ -73,7 +73,7 @@
       * So that I can update or delete any change of opinion, or new opinions I have formed over time.
 
 
-### Cart 
+## Cart 
 
 * As a logged in user, I want to be able to view my cart and all associated information including, total cost of labor and products.
   * When I'm on the `/cart` page:
