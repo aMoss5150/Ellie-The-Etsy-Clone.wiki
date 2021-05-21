@@ -33,6 +33,6 @@
 | created_at  | timestamp |               |
 | updated_at  | timestamp |               |
 
-Ref: Reviews.user_id > Users.id
-Ref: Reviews.product_id > Products.id
+### Ref: Reviews.user_id > Users.id
+### Ref: Reviews.product_id > Products.id
 
