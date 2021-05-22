@@ -25,8 +25,9 @@
 
 ## Reviews
 
-| id          | int       | pk, increment |
+| name        | type      | details       |
 |-------------|-----------|---------------|
+| id          | int       | pk, increment |
 | description | text      | not null      |
 | user_id     | int       | not null      |
 | product_id  | int       | not null      |
