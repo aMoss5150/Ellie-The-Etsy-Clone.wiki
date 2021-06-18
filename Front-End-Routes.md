@@ -31,15 +31,15 @@ This page displays the twelve random products with their image and name  as well
 
 This page displays all listings of products with a certain type as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /api/products/:productType`
+* `GET /api/products/`
   
 
 ## `/:productType/:productId`
 
 This page displays a single listing of a product it will also allow you to read reviews and create your own as well as including a navigation bar with login/signup or logout buttons.
 
-* `GET /api/products/:productType/:productId`
-* `POST /api/products/:productType/:productId`
+* `GET /api/products/:id`
+* `POST /api/products/:id`
 
 ## `/cart`
 
