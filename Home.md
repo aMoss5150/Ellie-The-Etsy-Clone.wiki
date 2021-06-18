@@ -20,7 +20,7 @@ Schema of the PostgresQL database
 API routes that return JSON and that will be used by the frontend routes for
 accessing the database from the backend
 
-##  [Front-end Routes](https://github.com/aMoss5150/Ellie-The-Etsy-Clone/wiki/Database-Schema)
+##  [Front-end Routes](https://github.com/aMoss5150/Ellie-The-Etsy-Clone/wiki/Front-End-Routes)
 
 Routes that return an HTML page that the user can interact with
 
