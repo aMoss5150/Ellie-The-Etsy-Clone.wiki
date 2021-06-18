@@ -11,11 +11,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user may view the listings of products of a specified type
   
-  * `GET /api/products/:productType`
+  * `GET /api/products`
   
 
 ## ProductListing
 
 * A logged in user may view a single products details, reviews, add and delete from cart
   
-  * `GET /api/products/:productType/:productId`
+  * `GET /api/products/:id`
